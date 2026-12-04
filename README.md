@@ -42,7 +42,7 @@ I'm currently building my foundations in Python, Machine Learning, and Data Scie
 
 ### 📫 Connect With Me
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@YOUR_USERNAME](https://github.com/itskanero)
 - Email: its.kanero@gmail.com
 
 ---
